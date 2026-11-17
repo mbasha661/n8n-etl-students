@@ -1,0 +1,19 @@
+name,email,course,status,enrolled_date
+  JOHN  ,JOHN@gmail.com,Python,enrolled,2026-01-05
+priya,PRIYA@yahoo.com,Data Science,enrolled,2026-01-07
+  Arun Kumar,arun.k@gmail.com,Python,Enrolled,2026-01-08
+divya,,AI & ML,pending,2026-01-10
+john,john@gmail.com,Python,enrolled,2026-01-05
+MEENA,meena@outlook.com,Data Science,ENROLLED,2026-01-12
+karthik,karthik @gmail.com,AI & ML,enrolled,2026-01-15
+  Anitha  Raj,anitha.raj@gmail.com,Python,dropped,2026-01-18
+vignesh,VIGNESH@gmail.com,Web Dev,enrolled,2026-01-20
+Priya,priya@yahoo.com,Data Science,enrolled,2026-01-07
+sandhya,sandhya@,Web Dev,pending,2026-01-21
+mohan raj,  mohan.raj@gmail.com  ,AI & ML,enrolled,2026-01-22
+LAKSHMI,lakshmi@gmail.com,Python,enrolled,2026-01-25
+arun kumar,arun.k@gmail.com,Python,Enrolled,2026-01-08
+deepak,deepak@gmail.com,Data Science,enrolled,2026-01-26
+  revathi,REVATHI@GMAIL.COM,Web Dev,dropped,2026-01-28
+suresh,,Python,enrolled,2026-02-01
+keerthana,keerthana@gmail.com,AI & ML,enrolled,2026-02-02
